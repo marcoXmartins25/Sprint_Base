@@ -1,21 +1,6 @@
 require('dotenv').config();
-const express = require('express');
-const cors = require('cors');
-const multer = require('multer');
-const path = require('path');
-const { verifyToken } = require('./routes/auth');
-const authRoutes = require('./routes/auth').router;
-const sprintRoutes = require('./routes/sprints');
-const taskRoutes = require('./routes/tasks');
-const reportRoutes = require('./routes/reports');
-const planRoutes = require('./routes/plan');
-const brandingRoutes = require('./routes/branding');
-const usersRoutes = require('./routes/users');
-const companiesRoutes = require('./routes/companies');
-const teamRoutes = require('./routes/team');
-const invitesRoutes = require('./routes/invites');
+const app = require('./app');
 
-const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.use(cors());
